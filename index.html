@@ -661,6 +661,86 @@
   /* ===== PROJECTS / ARCADE SECTION ===== */
   #projects { background: var(--bg2); }
 
+  /* Style Tambahan Khusus Showcase Project Campus Guard */
+  .featured-project-card {
+    background: var(--surface);
+    border: 1px solid var(--border2);
+    border-radius: 10px;
+    padding: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .featured-project-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--cyan), var(--purple2), var(--pink));
+  }
+  .project-header-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .project-title-text h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 0.4rem;
+    color: var(--text);
+  }
+  .project-title-text p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    max-width: 650px;
+    line-height: 1.7;
+  }
+  .project-shots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.2rem;
+    margin: 2rem 0;
+  }
+  .project-shot-item {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    padding: 0.8rem;
+    transition: all 0.3s;
+  }
+  .project-shot-item:hover {
+    border-color: var(--cyan);
+    transform: translateY(-4px);
+  }
+  .project-shot-item img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    border-radius: 4px;
+    background: var(--bg2);
+  }
+  .project-shot-item span {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin-top: 0.6rem;
+  }
+  .figma-embed-wrap {
+    width: 100%;
+    height: 540px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border2);
+    margin-top: 2rem;
+    background: #000;
+  }
+
   .arcade-intro {
     background: var(--surface);
     border: 1px solid var(--border2);
@@ -1328,9 +1408,7 @@
 </head>
 <body>
 
-<!-- ============================================================
-     BOOT LOADER OVERLAY — injected, does not touch original code
-     ============================================================ -->
+<!-- BOOT LOADER OVERLAY -->
 <div id="boot-loader">
   <div id="boot-inner">
     <div id="boot-header">
@@ -1351,7 +1429,6 @@
 </div>
 
 <style>
-  /* ── Boot Loader Styles ── */
   #boot-loader {
     position: fixed;
     inset: 0;
@@ -1460,7 +1537,6 @@
     animation: boot-appear 0.3s forwards;
   }
 
-  /* colour helpers */
   .boot-cyan   { color: #00e5ff; }
   .boot-purple { color: #a78bfa; }
   .boot-green  { color: #4ade80; }
@@ -1470,7 +1546,6 @@
 
 <script>
 (function() {
-  /* ── Boot sequences ── */
   const LINES = [
     { delay:  0,   tag:'[BIOS]',  cls:'bl-tag',  text: 'Initialising hardware abstraction layer…',    end:'bl-ok',  endTxt:'  OK' },
     { delay:  80,  tag:'[MEM]',   cls:'bl-tag',  text: 'Checking RAM  →  16384 MB detected',          end:'bl-ok',  endTxt:'  PASS' },
@@ -1503,10 +1578,9 @@
   const doneEl    = document.getElementById('boot-done');
   const loader    = document.getElementById('boot-loader');
 
-  const TOTAL_DURATION = 1820; // ms when last line fires
-  const HIDE_AFTER     = 900;  // ms after done message before fade-out
+  const TOTAL_DURATION = 1820;
+  const HIDE_AFTER     = 900;
 
-  /* Render each line */
   LINES.forEach((ln, i) => {
     setTimeout(() => {
       const row = document.createElement('div');
@@ -1518,19 +1592,16 @@
       container.appendChild(row);
       container.scrollTop = container.scrollHeight;
 
-      /* progress bar */
       const pct = Math.round(((i + 1) / LINES.length) * 100);
       fill.style.width = pct + '%';
       pctEl.textContent = pct + '%';
     }, ln.delay);
   });
 
-  /* Show "done" message */
   setTimeout(() => {
     doneEl.style.display = 'block';
   }, TOTAL_DURATION + 100);
 
-  /* Dismiss on keypress or click */
   function dismiss() {
     loader.classList.add('fade-out');
     setTimeout(() => loader.remove(), 650);
@@ -1538,20 +1609,14 @@
     document.removeEventListener('click',   dismiss);
   }
 
-  /* Auto-dismiss after done + delay */
   setTimeout(() => dismiss(), TOTAL_DURATION + HIDE_AFTER);
 
-  /* Allow early skip after 60% loaded */
   setTimeout(() => {
     document.addEventListener('keydown', dismiss);
     document.addEventListener('click',   dismiss);
   }, TOTAL_DURATION * 0.6);
 })();
 </script>
-<!-- ============================================================
-     END BOOT LOADER
-     ============================================================ -->
-
 
 <div class="cursor" id="cursor"></div>
 <div class="cursor-ring" id="cursorRing"></div>
@@ -1782,7 +1847,6 @@
   <h2 class="section-title reveal">Certificates</h2>
   <p class="section-sub reveal">Proof of skills, one certification at a time.</p>
   <div class="cert-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 800px;">
-    <!-- Sertifikat 1 (IoT) -->
     <div class="cert-card reveal" onclick="window.open('IOT.jpeg')">
       <div style="width:100%;height:200px;overflow:hidden;border-radius:4px;margin-bottom:1.2rem;border:1px solid var(--border);">
         <img src="IOT.jpeg" alt="IOT Certificate" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
@@ -1792,7 +1856,6 @@
       <div class="cert-year">Participant · December 2024</div>
     </div>
 
-    <!-- Sertifikat 2 (Samsung Innovation Campus) -->
     <div class="cert-card reveal" onclick="window.open('SIC.png')">
       <div style="width:100%;height:200px;overflow:hidden;border-radius:4px;margin-bottom:1.2rem;border:1px solid var(--border);">
         <img src="SIC.png" alt="Samsung Innovation Campus Certificate" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
@@ -1804,15 +1867,63 @@
   </div>
 </section>
 
-<!-- PROJECTS / ARCADE -->
+<!-- PROJECTS -->
 <section id="projects">
   <div class="section-tag reveal">Work</div>
-  <h2 class="section-title reveal">Projects</h2>
+  <h2 class="section-title reveal">Featured Projects</h2>
 
+  <!-- FEATURED PROJECT: CAMPUS GUARD -->
+  <div class="featured-project-card reveal">
+    <div class="project-header-info">
+      <div class="project-title-text">
+        <h3>Campus Guard – Sistem Penanganan Cepat</h3>
+        <p>Progressive Web App (PWA) & UI/UX Design untuk sistem pelaporan darurat, tindakan kekerasan seksual, dan bullying di lingkungan kampus dengan mengutamakan anonimitas serta kemudahan akses korban.</p>
+      </div>
+      <a href="https://www.figma.com/proto/wsjNHIiI1qo1UQ8a7DC1oB/SISTEM-PENANGANAN-CEPAT?node-id=646-500&p=f&viewport=353%2C607%2C0.18&t=sj4XMV0Mh754PqlW-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=341%3A520&page-id=13%3A2" target="_blank" class="btn-primary" style="margin-top:0.5rem;">
+        <span>Figma Prototype</span> <span>↗</span>
+      </a>
+    </div>
+
+    <div class="skill-items" style="margin-bottom: 1.5rem;">
+      <span class="skill-tag">Figma</span>
+      <span class="skill-tag">UI/UX Design</span>
+      <span class="skill-tag">PWA Architecture</span>
+      <span class="skill-tag">Prototyping</span>
+    </div>
+
+    <!-- Screenshots Grid -->
+    <div class="project-shots-grid">
+      <div class="project-shot-item">
+        <img src="Login-page.png" alt="Login Page UI" />
+        <span>Login Page</span>
+      </div>
+      <div class="project-shot-item">
+        <img src="kontak-darurat-page.png" alt="Kontak Darurat UI" />
+        <span>Kontak Darurat</span>
+      </div>
+      <div class="project-shot-item">
+        <img src="Informasi-page.png" alt="Informasi Page UI" />
+        <span>Portal Informasi</span>
+      </div>
+    </div>
+
+    <!-- Live Interactive Figma Embed -->
+    <div class="figma-embed-wrap">
+      <iframe 
+        style="border: none;" 
+        width="100%" 
+        height="100%" 
+        src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FwsjNHIiI1qo1UQ8a7DC1oB%2FSISTEM-PENANGANAN-CEPAT%3Fnode-id%3D646-500%26p%3Df%26viewport%3D353%252C607%252C0.18%26t%3Dsj4XMV0Mh754PqlW-1%26scaling%3Dscale-down%26content-scaling%3Dfixed%26starting-point-node-id%3D341%253A520%26page-id%3D13%253A2" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+  <!-- EASTER EGG ARCADE -->
   <div class="arcade-intro reveal">
     <div class="arcade-intro-badge">🎮 Easter Egg Found</div>
-    <h3>Oh wait — the projects are in here!</h3>
-    <p>Feeling bored? The real projects are still loading... but in the meantime, pick a game and have some fun. Choose your challenge below!</p>
+    <h3>Oh wait — the mini-games are in here!</h3>
+    <p>Feeling bored? Take a break, pick a game below, and have some fun!</p>
   </div>
 
   <div class="game-selector reveal">
@@ -2346,7 +2457,6 @@ function selectGame(name) {
   let spawnTimer = 0;
   let spawnInterval = 90;
   let frameCount = 0;
-  let started = false;
 
   function getCyan() {
     return getComputedStyle(document.documentElement).getPropertyValue('--cyan').trim() || '#00e5ff';
@@ -2618,7 +2728,7 @@ function selectGame(name) {
   const CELL = 20;
   const COLS = Math.floor(canvas.width / CELL);
   const ROWS = Math.floor(canvas.height / CELL);
-  let snake, dir, nextDir, food, score, hiScore, running, frameId, stepInterval;
+  let snake, dir, nextDir, food, score, hiScore, running, stepInterval;
   hiScore = parseInt(localStorage.getItem('snake-hi') || '0');
   hiEl.textContent = hiScore;
 
@@ -2827,9 +2937,9 @@ function selectGame(name) {
   const GAME_DURATION = 30;
 
   let score = 0, count = 0, escaped = 0, bestScore = parseInt(localStorage.getItem('bug-best') || '0');
-  let bugs = [], gameRunning = false;
+  let gameRunning = false;
   let timeLeft = GAME_DURATION;
-  let gameInterval, spawnInterval, timerInterval;
+  let spawnInterval, timerInterval;
 
   bestEl.textContent = bestScore;
 
