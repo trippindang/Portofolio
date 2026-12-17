@@ -658,7 +658,6 @@
   .cert-title { font-size: 1rem; font-weight: 700; margin-bottom: 0.5rem; line-height: 1.4; }
   .cert-year { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted2); }
 
-  /* ===== PROJECTS SECTION ===== */
   #projects { background: var(--bg2); }
 
   .featured-project-card {
@@ -868,7 +867,6 @@
   }
   .game-body { padding: 1.5rem; }
 
-  /* ===== GAME: TREX ===== */
   #game-trex canvas {
     display: block;
     background: transparent;
@@ -894,7 +892,6 @@
   }
   .game-msg span { color: var(--cyan); }
 
-  /* ===== GAME: HACKER TYPING ===== */
   .hacker-display {
     background: #000;
     border: 1px solid rgba(0,229,255,0.2);
@@ -942,14 +939,12 @@
     transition: width 0.2s;
   }
 
-  /* ===== GAME: SNAKE ===== */
   #game-snake canvas {
     display: block;
     margin: 0 auto;
     border-radius: 4px;
   }
 
-  /* ===== GAME: MEMORY MATCH ===== */
   .memory-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -996,7 +991,6 @@
   }
   .mem-stats span { color: var(--cyan); font-weight: 700; }
 
-  /* ===== GAME: CATCH THE BUG ===== */
   .bug-arena {
     position: relative;
     width: 100%;
@@ -1070,7 +1064,6 @@
   }
   .game-action-btn.secondary:hover { background: rgba(0,229,255,0.08); }
 
-  /* CV Section */
   #cv { background: var(--bg); }
   .cv-container {
     background: var(--surface);
@@ -1125,7 +1118,6 @@
   .cv-item-title { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.2rem; }
   .cv-item-sub { font-size: 0.8rem; color: var(--muted); font-family: var(--font-mono); }
 
-  /* ACHIEVEMENTS SECTION */
   #achievements { background: var(--bg2); }
   .ach-panel {
     background: var(--surface);
@@ -1228,7 +1220,6 @@
   }
   .ach-card.unlocked .ach-card-desc { color: var(--muted); }
 
-  /* CONTACT */
   #contact { background: var(--bg2); }
   .contact-wrap {
     display: grid;
@@ -1350,7 +1341,6 @@
   }
   .footer-social:hover { border-color: var(--border2); color: var(--cyan); }
 
-  /* Achievement Toast */
   .achievement-toast {
     position: fixed;
     bottom: 6rem;
@@ -1406,7 +1396,6 @@
 </head>
 <body>
 
-<!-- BOOT LOADER OVERLAY -->
 <div id="boot-loader">
   <div id="boot-inner">
     <div id="boot-header">
@@ -1634,7 +1623,6 @@
   </div>
 </div>
 
-<!-- NAV -->
 <nav id="nav">
   <a class="nav-logo" href="#hero">nicholas_abel.exe</a>
   <ul class="nav-links">
@@ -1650,7 +1638,6 @@
   <a class="nav-cta" href="#contact">Hire Me</a>
 </nav>
 
-<!-- HERO -->
 <section id="hero">
   <div class="hero-grid-bg"></div>
   <div class="hero-orb hero-orb-1"></div>
@@ -1681,7 +1668,6 @@
   </div>
 </section>
 
-<!-- ABOUT -->
 <section id="about">
   <div class="section-tag reveal">About Me</div>
   <div class="about-grid">
@@ -1719,7 +1705,6 @@
   </div>
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
   <div class="section-tag reveal">Tech Stack</div>
   <h2 class="section-title reveal">What I Work With</h2>
@@ -1827,7 +1812,6 @@
   </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section id="experience">
   <div class="section-tag reveal">Work History</div>
   <h2 class="section-title reveal">Experience</h2>
@@ -1839,7 +1823,6 @@
   </div>
 </section>
 
-<!-- CERTIFICATES -->
 <section id="certificates">
   <div class="section-tag reveal">Credentials</div>
   <h2 class="section-title reveal">Certificates</h2>
@@ -1865,12 +1848,10 @@
   </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
   <div class="section-tag reveal">Work</div>
   <h2 class="section-title reveal">Featured Projects</h2>
 
-  <!-- FEATURED PROJECT 1: VALSCRIMS -->
   <div class="featured-project-card reveal">
     <div class="project-header-info">
       <div class="project-title-text">
@@ -1898,12 +1879,10 @@
     <div class="project-shots-grid" style="grid-template-columns: 1fr;">
       <div class="project-shot-item">
         <img src="valscrims.gif" alt="ValoScrims Live GIF Preview" style="height: auto; max-height: 480px; object-fit: cover;" />
-
       </div>
     </div>
   </div>
 
-  <!-- FEATURED PROJECT 2: CAMPUS GUARD -->
   <div class="featured-project-card reveal">
     <div class="project-header-info">
       <div class="project-title-text">
@@ -1922,7 +1901,6 @@
       <span class="skill-tag">Prototyping</span>
     </div>
 
-    <!-- Screenshots Grid -->
     <div class="project-shots-grid">
       <div class="project-shot-item">
         <img src="Login-page.png" alt="Login Page UI" />
@@ -1938,7 +1916,6 @@
       </div>
     </div>
 
-    <!-- Live Interactive Figma Embed -->
     <div class="figma-embed-wrap">
       <iframe 
         style="border: none;" 
@@ -1950,7 +1927,6 @@
     </div>
   </div>
 
-  <!-- FEATURED PROJECT 3: VEHICLE TUNING -->
   <div class="featured-project-card reveal">
     <div class="project-header-info">
       <div class="project-title-text">
@@ -1972,12 +1948,41 @@
     <div class="project-shots-grid" style="grid-template-columns: 1fr;">
       <div class="project-shot-item">
         <img src="vehicletuning.gif" alt="Vehicle Tuning Live GIF Preview" style="height: auto; max-height: 480px; object-fit: cover;" />
-
       </div>
     </div>
   </div>
 
-  <!-- EASTER EGG ARCADE -->
+  <div class="featured-project-card reveal">
+    <div class="project-header-info">
+      <div class="project-title-text">
+        <h3>antidoomscroll — Focus & Posture Guard</h3>
+        <p>Lightweight Windows desktop application built with Python and OpenCV that tracks your face position locally via webcam to detect when you look down for too long. Features a locked 10-second delay, temporary hair/hand occlusion tolerance, external webcam switching, one-click posture calibration, and visual/audio alerts.</p>
+      </div>
+      <div style="display: flex; gap: 0.8rem; margin-top: 0.5rem; flex-wrap: wrap;">
+        <a href="https://github.com/trippindang/antidoomscroll/releases/download/v0.0.1/antidoomscroll-windows.zip" target="_blank" class="btn-primary">
+          <span>Download (.exe)</span> <span>↓</span>
+        </a>
+        <a href="https://github.com/trippindang/antidoomscroll" target="_blank" class="btn-outline">
+          <span>Source Code</span> <span>↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="skill-items" style="margin-bottom: 1.5rem;">
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">OpenCV</span>
+      <span class="skill-tag">Tkinter</span>
+      <span class="skill-tag">PyInstaller</span>
+      <span class="skill-tag">Desktop App</span>
+    </div>
+
+    <div class="project-shots-grid" style="grid-template-columns: 1fr;">
+      <div class="project-shot-item">
+        <img src="antidoomscroll.gif" alt="antidoomscroll Live GIF Preview" style="height: auto; max-height: 480px; object-fit: cover;" />
+      </div>
+    </div>
+  </div>
+
   <div class="arcade-intro reveal">
     <div class="arcade-intro-badge">🎮 Easter Egg Found</div>
     <h3>Oh wait — the mini-games are in here!</h3>
@@ -2012,7 +2017,6 @@
     </button>
   </div>
 
-  <!-- GAME 1: T-REX RUNNER -->
   <div class="game-window active" id="game-trex">
     <div class="game-titlebar">
       <div class="tb-dot tb-red"></div>
@@ -2034,7 +2038,6 @@
     </div>
   </div>
 
-  <!-- GAME 2: HACKER TYPING -->
   <div class="game-window" id="game-hacker">
     <div class="game-titlebar">
       <div class="tb-dot tb-red"></div>
@@ -2067,7 +2070,6 @@
     </div>
   </div>
 
-  <!-- GAME 3: SNAKE TERMINAL -->
   <div class="game-window" id="game-snake">
     <div class="game-titlebar">
       <div class="tb-dot tb-red"></div>
@@ -2092,7 +2094,6 @@
     </div>
   </div>
 
-  <!-- GAME 4: MEMORY MATCH -->
   <div class="game-window" id="game-memory">
     <div class="game-titlebar">
       <div class="tb-dot tb-red"></div>
@@ -2113,7 +2114,6 @@
     </div>
   </div>
 
-  <!-- GAME 5: CATCH THE BUG -->
   <div class="game-window" id="game-bug">
     <div class="game-titlebar">
       <div class="tb-dot tb-red"></div>
@@ -2138,7 +2138,6 @@
   </div>
 </section>
 
-<!-- CV -->
 <section id="cv">
   <div class="section-tag reveal">Resume</div>
   <h2 class="section-title reveal">Curriculum Vitae</h2>
@@ -2181,7 +2180,6 @@
   </div>
 </section>
 
-<!-- ACHIEVEMENTS -->
 <section id="achievements">
   <div class="section-tag reveal">Unlocked</div>
   <h2 class="section-title reveal">Your Achievements</h2>
@@ -2195,7 +2193,6 @@
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="section-tag reveal">Get In Touch</div>
   <div class="contact-wrap">
@@ -2267,7 +2264,6 @@
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="footer-logo">nicholas_abel<span>.exe</span></div>
   <div class="footer-copy">© 2026 Nicholas Abel Suryo Wicaksono. Built with Love.</div>
@@ -2280,7 +2276,6 @@
 </footer>
 
 <script>
-// ===== CUSTOM CURSOR =====
 const cursor = document.getElementById('cursor');
 const cursorRing = document.getElementById('cursorRing');
 let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
@@ -2302,11 +2297,9 @@ document.querySelectorAll('a, button, .cert-card, .skill-card, .mem-card, .game-
   el.addEventListener('mouseleave', () => cursorRing.classList.remove('hovered'));
 });
 
-// ===== NAV SCROLL =====
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 50); });
 
-// ===== TYPING EFFECT =====
 const phrases = ['Informatics Student','Java Developer','Python Programmer','Web Designer','Creative Editor','Cisco Networker','Problem Solver'];
 let phraseIndex = 0, charIndex = 0, deleting = false;
 const typedEl = document.getElementById('typed-text');
@@ -2323,14 +2316,12 @@ function typeEffect() {
 }
 setTimeout(typeEffect, 1500);
 
-// ===== SCROLL REVEAL =====
 const reveals = document.querySelectorAll('.reveal');
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } });
 }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
 reveals.forEach(el => observer.observe(el));
 
-// ===== FORM SUBMIT =====
 function handleFormSubmit() {
   const btn = document.querySelector('.form-submit');
   btn.textContent = 'Message Sent ✓';
@@ -2339,7 +2330,6 @@ function handleFormSubmit() {
   setTimeout(() => { btn.textContent = 'Send Message →'; btn.style.background = 'var(--cyan)'; }, 3000);
 }
 
-// ===== SMOOTH ANCHOR SCROLL =====
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     e.preventDefault();
@@ -2348,14 +2338,12 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-// ===== PARALLAX =====
 window.addEventListener('scroll', () => {
   const scrollY = window.scrollY;
   document.querySelector('.hero-orb-1').style.transform = `translateY(${scrollY * 0.2}px)`;
   document.querySelector('.hero-orb-2').style.transform = `translateY(${scrollY * -0.15}px)`;
 });
 
-// ===== DARK/LIGHT TOGGLE =====
 const themeToggle = document.getElementById('themeToggle');
 const html = document.documentElement;
 const savedTheme = localStorage.getItem('na-theme') || 'dark';
@@ -2368,7 +2356,6 @@ themeToggle.addEventListener('click', () => {
   if (next === 'light') unlockAchievement('daywalker');
 });
 
-// ===== SCROLL PROGRESS BAR =====
 const progressBar = document.getElementById('scrollProgressBar');
 window.addEventListener('scroll', () => {
   const scrollTop = window.scrollY;
@@ -2376,7 +2363,6 @@ window.addEventListener('scroll', () => {
   progressBar.style.width = ((scrollTop / docHeight) * 100) + '%';
 });
 
-// ===== RADIAL SKILL BARS =====
 const CIRC = 2 * Math.PI * 26;
 const radialObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
@@ -2396,7 +2382,6 @@ document.querySelectorAll('.skill-card').forEach(card => {
   radialObserver.observe(card);
 });
 
-// ===== ACHIEVEMENT SYSTEM =====
 const ACHIEVEMENTS = {
   explorer:    { icon: '🗺️', title: 'The Explorer',         desc: 'Scrolled to the very bottom' },
   daywalker:   { icon: '☀️', title: 'Day Walker',           desc: 'Switched to light mode' },
@@ -2482,7 +2467,6 @@ const explorerObs = new IntersectionObserver(entries => {
 }, { threshold: 0.5 });
 explorerObs.observe(footer);
 
-// ===== GAME SWITCHER =====
 function selectGame(name) {
   document.querySelectorAll('.game-window').forEach(w => w.classList.remove('active'));
   document.querySelectorAll('.game-btn').forEach(b => b.classList.remove('active'));
@@ -2491,9 +2475,6 @@ function selectGame(name) {
   if (name === 'snake') resetSnake();
 }
 
-// =======================================================
-// GAME 1: T-REX RUNNER
-// =======================================================
 (function() {
   const canvas = document.getElementById('trex-canvas');
   const ctx = canvas.getContext('2d');
@@ -2652,9 +2633,6 @@ function selectGame(name) {
   drawPlayer();
 })();
 
-// =======================================================
-// GAME 2: HACKER TYPING
-// =======================================================
 (function() {
   const WORDS = [
     'sudo rm -rf /', 'git commit -m "fix"', 'npm install', 'python3 main.py',
@@ -2772,9 +2750,6 @@ function selectGame(name) {
   resetHacker();
 })();
 
-// =======================================================
-// GAME 3: SNAKE TERMINAL
-// =======================================================
 (function() {
   const canvas = document.getElementById('snake-canvas');
   const ctx = canvas.getContext('2d');
@@ -2893,9 +2868,6 @@ function selectGame(name) {
   setInterval(draw, 50);
 })();
 
-// =======================================================
-// GAME 4: MEMORY MATCH
-// =======================================================
 (function() {
   const ICONS = [
     { label: 'JS', emoji: '🟨' },
@@ -2979,9 +2951,6 @@ function selectGame(name) {
   buildGrid();
 })();
 
-// =======================================================
-// GAME 5: CATCH THE BUG
-// =======================================================
 (function() {
   const arena = document.getElementById('bug-arena');
   const scoreEl = document.getElementById('bug-score');
